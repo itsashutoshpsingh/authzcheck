@@ -1,0 +1,15 @@
+name: juiceshop
+base_url: http://127.0.0.1:3000
+spec: openapi.yml
+state_file: state.json
+actors:
+  A:
+    login: {method: POST, path: /rest/user/login, json: {email: ac-a@juice.test, password: "Passw0rd!A"}, token_path: authentication.token, header: "Authorization: Bearer {token}"}
+  B:
+    login: {method: POST, path: /rest/user/login, json: {email: ac-b@juice.test, password: "Passw0rd!B"}, token_path: authentication.token, header: "Authorization: Bearer {token}"}
+markers:
+  A: ["$a_userid"]
+param_sources:
+  id: {value: "$a_basket"}
+include:
+  - "GET /rest/basket/{id}"

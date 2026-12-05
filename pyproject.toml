@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "authzcheck"
+version = "0.1.0"
+description = "Find broken object-level and function-level authorization (IDOR/BOLA/BFLA) in HTTP APIs from an OpenAPI spec and two user sessions."
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Ashutosh Pal Singh"}]
+requires-python = ">=3.11"
+dependencies = [
+  "httpx==0.28.1",
+  "pyyaml==6.0.3",
+]
+
+[project.optional-dependencies]
+plots = ["matplotlib==3.10.7"]
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "ruff==0.14.4"]
+
+[project.scripts]
+authzcheck = "authzcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]

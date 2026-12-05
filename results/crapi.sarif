@@ -1,0 +1,114 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "authzcheck",
+          "informationUri": "https://github.com/itsashutoshpsingh/authzcheck",
+          "rules": [
+            {
+              "id": "object-read-crossuser",
+              "shortDescription": {
+                "text": "BOLA / IDOR (read another user's object)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            },
+            {
+              "id": "unauth-access",
+              "shortDescription": {
+                "text": "Broken authentication (no session required)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "object-read-crossuser",
+          "level": "error",
+          "message": {
+            "text": "GET /identity/api/v2/vehicle/{vehicleId}/location: A's private value(s) ['alice-ac@example.com'] returned to B; body 100% identical to A's own response (attacker=B)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/identity/api/v2/vehicle/c822da91-dc53-40b3-a843-5df1cbb9667c/location"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "endpoint": "GET /identity/api/v2/vehicle/{vehicleId}/location",
+            "method": "GET",
+            "attacker": "B",
+            "owner_status": 200,
+            "attacker_status": 200,
+            "control_status": 400,
+            "similarity": 1.0
+          }
+        },
+        {
+          "ruleId": "object-read-crossuser",
+          "level": "error",
+          "message": {
+            "text": "GET /workshop/api/shop/orders/{order_id}: A's private value(s) ['alice-ac@example.com'] returned to B; body 100% identical to A's own response (attacker=B)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/workshop/api/shop/orders/8"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "endpoint": "GET /workshop/api/shop/orders/{order_id}",
+            "method": "GET",
+            "attacker": "B",
+            "owner_status": 200,
+            "attacker_status": 200,
+            "control_status": 404,
+            "similarity": 1.0
+          }
+        },
+        {
+          "ruleId": "unauth-access",
+          "level": "error",
+          "message": {
+            "text": "GET /workshop/api/shop/orders/{order_id}: A's private value(s) ['alice-ac@example.com'] returned to anon; body 100% identical to A's own response (attacker=anon)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/workshop/api/shop/orders/8"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "endpoint": "GET /workshop/api/shop/orders/{order_id}",
+            "method": "GET",
+            "attacker": "anon",
+            "owner_status": 200,
+            "attacker_status": 200,
+            "control_status": 404,
+            "similarity": 1.0
+          }
+        }
+      ],
+      "properties": {
+        "target": "crapi"
+      }
+    }
+  ]
+}

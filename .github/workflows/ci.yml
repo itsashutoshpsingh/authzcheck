@@ -1,0 +1,17 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e . && pip install pytest==8.4.2 ruff==0.14.4
+      - run: ruff check src tests
+      - run: python -m pytest -q
+      # Recompute the published table from the committed findings and ZAP reports,
+      # and fail if results/table.json no longer follows from them.
+      - run: python -m authzcheck.cli score --root . --offline
+      - run: git diff --exit-code results/table.json results/table.md results/per_endpoint.csv

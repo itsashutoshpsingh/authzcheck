@@ -1,0 +1,2989 @@
+{
+	"@programName": "ZAP",
+	"@version": "2.17.1",
+	"@generated": "Sat, 5 Dec 2026 03:20:00",
+	"created": "2026-12-05T03:20:00.841161244Z",
+	"insights":[
+		{
+			"level": "Medium",
+			"reason": "Exceeded High",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "85"
+		},
+		{
+			"level": "Low",
+			"reason": "Warning",
+			"site": "",
+			"key": "insight.log.error",
+			"description": "ZAP errors logged - see the zap.log file for details",
+			"statistic": "48"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "",
+			"key": "insight.network.failure",
+			"description": "Percentage of network failures",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Exceeded Low",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.code.5xx",
+			"description": "Percentage of responses with status code 5xx",
+			"statistic": "13"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "44"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.ctype.application/problem+json",
+			"description": "Percentage of endpoints with content type application/problem+json",
+			"statistic": "14"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.ctype.image/png",
+			"description": "Percentage of endpoints with content type image/png",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.ctype.text/html",
+			"description": "Percentage of endpoints with content type text/html",
+			"statistic": "26"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.ctype.text/plain",
+			"description": "Percentage of endpoints with content type text/plain",
+			"statistic": "12"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.method.DELETE",
+			"description": "Percentage of endpoints with method DELETE",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "69"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.method.POST",
+			"description": "Percentage of endpoints with method POST",
+			"statistic": "26"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.method.PUT",
+			"description": "Percentage of endpoints with method PUT",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "189"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://127.0.0.1:8443",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "2"
+		}
+	],
+	"site":[ 
+		{
+			"@name": "https://127.0.0.1:8443",
+			"@host": "127.0.0.1",
+			"@port": "8443",
+			"@ssl": "true",
+			"alerts": [ 
+				{
+					"pluginid": "10038",
+					"alertRef": "10038-1",
+					"alert": "Content Security Policy (CSP) Header Not Set",
+					"name": "Content Security Policy (CSP) Header Not Set",
+					"riskcode": "2",
+					"confidence": "3",
+					"riskdesc": "Medium (High)",
+					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
+					"instances":[ 
+						{
+							"id": "918",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/receive_report?mechanic_code=TRAC_MECH1&problem_details=My%20car%20has%20engine%20trouble,%20and%20I%20need%20urgent%20help!&vin=0BZCX25UTBJ987271",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/receive_report (mechanic_code,problem_details,vin)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</p><p>https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</p><p>https://www.w3.org/TR/CSP/</p><p>https://w3c.github.io/webappsec-csp/</p><p>https://web.dev/articles/csp</p><p>https://caniuse.com/#feat=contentsecuritypolicy</p><p>https://content-security-policy.com/</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "73"
+				},
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Cross-Domain Misconfiguration",
+					"name": "Cross-Domain Misconfiguration",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
+					"instances":[ 
+						{
+							"id": "384",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/recent?limit=30&offset=0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/recent (limit,offset)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "291",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "354",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts ()({content,title})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "359",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9/comment",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9\/comment ()({content})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "385",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/new-coupon",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/new-coupon ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p><p>Configure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>",
+					"otherinfo": "<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "49"
+				},
+				{
+					"pluginid": "100000",
+					"alertRef": "100000-2",
+					"alert": "A Server Error response code was returned by the server",
+					"name": "A Server Error response code was returned by the server",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>A response code of 500 was returned by the server.</p><p>This may indicate that the application is failing to handle unexpected input correctly.</p><p>Raised by the 'Alert on HTTP Response Code Error' script</p>",
+					"instances":[ 
+						{
+							"id": "49",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/receive_report?mechanic_code=TRAC_MECH1&problem_details=My%20car%20has%20engine%20trouble,%20and%20I%20need%20urgent%20help!&vin=0BZCX25UTBJ987271",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/receive_report (mechanic_code,problem_details,vin)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "500",
+							"otherinfo": ""
+						},
+						{
+							"id": "813",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "500",
+							"otherinfo": ""
+						},
+						{
+							"id": "95",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/7920010314349950133",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/7920010314349950133",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "500",
+							"otherinfo": ""
+						},
+						{
+							"id": "6",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user/login-with-token",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user\/login-with-token ()({email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "500",
+							"otherinfo": ""
+						},
+						{
+							"id": "4",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "500",
+							"otherinfo": ""
+						},
+						{
+							"id": "3",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "500",
+							"otherinfo": ""
+						}
+					],
+					"count": "6",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "388",
+					"wascid": "20",
+					"sourceid": "73"
+				},
+				{
+					"pluginid": "90022",
+					"alertRef": "90022",
+					"alert": "Application Error Disclosure",
+					"name": "Application Error Disclosure",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>This page contains an error/warning message that may disclose sensitive information like the location of the file that produced the unhandled exception. This information can be used to launch further attacks against the web application. The alert could be a false positive if the error message is found inside a documentation page.</p>",
+					"instances":[ 
+						{
+							"id": "917",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/receive_report?mechanic_code=TRAC_MECH1&problem_details=My%20car%20has%20engine%20trouble,%20and%20I%20need%20urgent%20help!&vin=0BZCX25UTBJ987271",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/receive_report (mechanic_code,problem_details,vin)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "HTTP/1.1 500 Internal Server Error",
+							"otherinfo": ""
+						},
+						{
+							"id": "70",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user/login-with-token",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user\/login-with-token ()({email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "HTTP/1.1 500",
+							"otherinfo": ""
+						},
+						{
+							"id": "30",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "HTTP/1.1 500",
+							"otherinfo": ""
+						},
+						{
+							"id": "21",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "HTTP/1.1 500",
+							"otherinfo": ""
+						}
+					],
+					"count": "4",
+					"systemic": false,
+					"solution": "<p>Review the source code of this page. Implement custom error pages. Consider implementing a mechanism to provide a unique error reference/identifier to the client (browser) while logging the details on the server side and not exposing them to the user.</p>",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "550",
+					"wascid": "13",
+					"sourceid": "73"
+				},
+				{
+					"pluginid": "10036",
+					"alertRef": "10036-2",
+					"alert": "Server Leaks Version Information via \"Server\" HTTP Response Header Field",
+					"name": "Server Leaks Version Information via \"Server\" HTTP Response Header Field",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>The web/application server is leaking version information via the \"Server\" HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>",
+					"instances":[ 
+						{
+							"id": "26",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/forget-password",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/forget-password ()({email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "openresty/1.27.1.2",
+							"otherinfo": ""
+						},
+						{
+							"id": "27",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/login",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/login ()({email,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "openresty/1.27.1.2",
+							"otherinfo": ""
+						},
+						{
+							"id": "25",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/signup",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/signup ()({email,name,number,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "openresty/1.27.1.2",
+							"otherinfo": ""
+						},
+						{
+							"id": "31",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "openresty/1.27.1.2",
+							"otherinfo": ""
+						},
+						{
+							"id": "24",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "openresty/1.27.1.2",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to suppress the \"Server\" header or provide generic details.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://httpd.apache.org/docs/current/mod/core.html#servertokens</p><p>https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</p><p>https://www.troyhunt.com/shhh-dont-let-your-response-headers/</p>",
+					"cweid": "497",
+					"wascid": "13",
+					"sourceid": "7"
+				},
+				{
+					"pluginid": "10035",
+					"alertRef": "10035-1",
+					"alert": "Strict-Transport-Security Header Not Set",
+					"name": "Strict-Transport-Security Header Not Set",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.</p>",
+					"instances":[ 
+						{
+							"id": "386",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/recent?limit=30&offset=0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/recent (limit,offset)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "292",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "355",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts ()({content,title})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "360",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9/comment",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9\/comment ()({content})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "387",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/new-coupon",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/new-coupon ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to enforce Strict-Transport-Security.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html</p><p>https://owasp.org/www-community/Security_Headers</p><p>https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security</p><p>https://caniuse.com/stricttransportsecurity</p><p>https://datatracker.ietf.org/doc/html/rfc6797</p>",
+					"cweid": "319",
+					"wascid": "15",
+					"sourceid": "49"
+				},
+				{
+					"pluginid": "100001",
+					"alertRef": "100001",
+					"alert": "Unexpected Content-Type was returned",
+					"name": "Unexpected Content-Type was returned",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>A Content-Type of text/html was returned by the server.</p><p>This is not one of the types expected to be returned by an API.</p><p>Raised by the 'Alert on Unexpected Content Types' script</p>",
+					"instances":[ 
+						{
+							"id": "654",
+							"uri": "https://127.0.0.1:8443",
+							"nodeName": "https:\/\/127.0.0.1:8443",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8511",
+							"uri": "https://127.0.0.1:8443/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "54",
+							"uri": "https://127.0.0.1:8443/2711071401575775026",
+							"nodeName": "https:\/\/127.0.0.1:8443\/2711071401575775026",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "691",
+							"uri": "https://127.0.0.1:8443/community",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6362",
+							"uri": "https://127.0.0.1:8443/computeMetadata/v1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/computeMetadata\/v1\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "713",
+							"uri": "https://127.0.0.1:8443/identity",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6356",
+							"uri": "https://127.0.0.1:8443/latest/meta-data/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/latest\/meta-data\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6387",
+							"uri": "https://127.0.0.1:8443/metadata/instance",
+							"nodeName": "https:\/\/127.0.0.1:8443\/metadata\/instance",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6389",
+							"uri": "https://127.0.0.1:8443/metadata/v1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/metadata\/v1",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6371",
+							"uri": "https://127.0.0.1:8443/opc/v1/instance/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/opc\/v1\/instance\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6378",
+							"uri": "https://127.0.0.1:8443/opc/v2/instance/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/opc\/v2\/instance\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "6391",
+							"uri": "https://127.0.0.1:8443/openstack/latest/meta_data.json",
+							"nodeName": "https:\/\/127.0.0.1:8443\/openstack\/latest\/meta_data.json",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "774",
+							"uri": "https://127.0.0.1:8443/workshop",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8574",
+							"uri": "https://127.0.0.1:8443/workshop/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "82",
+							"uri": "https://127.0.0.1:8443/workshop/8713083092385969827",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/8713083092385969827",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "776",
+							"uri": "https://127.0.0.1:8443/workshop/api",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8578",
+							"uri": "https://127.0.0.1:8443/workshop/api/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "84",
+							"uri": "https://127.0.0.1:8443/workshop/api/6970677282674973463",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/6970677282674973463",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "778",
+							"uri": "https://127.0.0.1:8443/workshop/api/management",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8584",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "86",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/4583047565287865602",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/4583047565287865602",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "780",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8587",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "88",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/619893817133161490",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/619893817133161490",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8589",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/all/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/all\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "781",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "90",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/8588597280929925829",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/8588597280929925829",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "9651",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/actuator/health",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/actuator\/health",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8594",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/mechanic_report/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/mechanic_report\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "50",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/receive_report?mechanic_code=TRAC_MECH1&problem_details=My%20car%20has%20engine%20trouble,%20and%20I%20need%20urgent%20help!&vin=0BZCX25UTBJ987271",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/receive_report (mechanic_code,problem_details,vin)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8591",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/receive_report/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/receive_report\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8598",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/service_requests/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/service_requests\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "789",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8602",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "92",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/8695401622539409054",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/8695401622539409054",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "799",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8604",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "94",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/4513105924751312987",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/4513105924751312987",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "815",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8614",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8610",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/1\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "96",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/7920010314349950133",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/7920010314349950133",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8608",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/all/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/all\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8616",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/products/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/products\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "45",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/return_qr_code",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/return_qr_code",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "image/png",
+							"otherinfo": ""
+						},
+						{
+							"id": "8612",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/return_qr_code/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/return_qr_code\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8507",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/signup/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/signup\/ ()({name,email,number,password,mechanic_code})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8505",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/contact_mechanic/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/contact_mechanic\/ ()({mechanic_api,mechanic_code,number_of_repeats,repeat_request_if_failed,problem_details,vin})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8514",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/apply_coupon/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/apply_coupon\/ ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8520",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/ ()({product_id,quantity})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8527",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/return_order/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/return_order\/",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8523",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/products/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/products\/ ()({name,image_url,price})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						},
+						{
+							"id": "8516",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/1\/ ()({product_id,quantity})",
+							"method": "PUT",
+							"param": "",
+							"attack": "",
+							"evidence": "text/html",
+							"otherinfo": ""
+						}
+					],
+					"count": "53",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "675"
+				},
+				{
+					"pluginid": "100000",
+					"alertRef": "100000-1",
+					"alert": "A Client Error response code was returned by the server",
+					"name": "A Client Error response code was returned by the server",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>A response code of 401 was returned by the server.</p><p>This may indicate that the application is failing to handle unexpected input correctly.</p><p>Raised by the 'Alert on HTTP Response Code Error' script</p>",
+					"instances":[ 
+						{
+							"id": "17",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/videos/12345",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/videos\/12345",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8498",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/videos/12345/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/videos\/12345\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "15",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/1",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8502",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/1\/",
+							"method": "DELETE",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "53",
+							"uri": "https://127.0.0.1:8443/2711071401575775026",
+							"nodeName": "https:\/\/127.0.0.1:8443\/2711071401575775026",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8512",
+							"uri": "https://127.0.0.1:8443/community/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "55",
+							"uri": "https://127.0.0.1:8443/community/6560122959770204423",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/6560122959770204423",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "694",
+							"uri": "https://127.0.0.1:8443/community/api",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8521",
+							"uri": "https://127.0.0.1:8443/community/api/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "56",
+							"uri": "https://127.0.0.1:8443/community/api/7080826636813815206",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/7080826636813815206",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "698",
+							"uri": "https://127.0.0.1:8443/community/api/v2",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8525",
+							"uri": "https://127.0.0.1:8443/community/api/v2/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "57",
+							"uri": "https://127.0.0.1:8443/community/api/v2/140290896000445186",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/140290896000445186",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "701",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8529",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "58",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/4594242584911359291",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/4594242584911359291",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "703",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "405",
+							"otherinfo": ""
+						},
+						{
+							"id": "8531",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "59",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/2175596227443936619",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/2175596227443936619",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "35",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/recent?limit=30&offset=0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/recent (limit,offset)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8532",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/recent/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/recent\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "32",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8530",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "60",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9/7319990840948392032",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9\/7319990840948392032",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "708",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8535",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "61",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/1529686149718186044",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/1529686149718186044",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6359",
+							"uri": "https://127.0.0.1:8443/computeMetadata/v1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/computeMetadata\/v1\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8537",
+							"uri": "https://127.0.0.1:8443/identity/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "62",
+							"uri": "https://127.0.0.1:8443/identity/601325365780190255",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/601325365780190255",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "720",
+							"uri": "https://127.0.0.1:8443/identity/api",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8538",
+							"uri": "https://127.0.0.1:8443/identity/api/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "63",
+							"uri": "https://127.0.0.1:8443/identity/api/7070140906954886571",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/7070140906954886571",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "724",
+							"uri": "https://127.0.0.1:8443/identity/api/auth",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8541",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "64",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/8218802624468061402",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/8218802624468061402",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "733",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "744",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8545",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "66",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/7008040959953125446",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/7008040959953125446",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "754",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8546",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "67",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user/7071577367333397811",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user\/7071577367333397811",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8542",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "65",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/8872861201069222",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/8872861201069222",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "756",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8549",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "68",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/4058520142233969678",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/4058520142233969678",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "758",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8550",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "69",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/8841706406987327774",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/8841706406987327774",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "760",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/user",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/user",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8553",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/user/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/user\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "73",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/user/5511230492250706988",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/user\/5511230492250706988",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "761",
+							"uri": "https://127.0.0.1:8443/identity/api/v2",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8555",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "74",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/5957506008412484847",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/5957506008412484847",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "763",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8557",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "75",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/5447466234834169648",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/5447466234834169648",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "764",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/videos",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/videos",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8558",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/videos/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/videos\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "76",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/admin/videos/8122566965636201329",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/admin\/videos\/8122566965636201329",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "766",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8561",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "77",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/3356189890689081218",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/3356189890689081218",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "10",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/dashboard",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/dashboard",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8562",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/dashboard/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/dashboard\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "767",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8566",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "13",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/1",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8564",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/1\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "78",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/5182702061475025305",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/5182702061475025305",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "16",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/convert_video?video_id=1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/convert_video (video_id)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8563",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/convert_video/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/convert_video\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "769",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8568",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "772",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/1929186d-8b67-4163-a208-de52a41f7301",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/1929186d-8b67-4163-a208-de52a41f7301",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8570",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/1929186d-8b67-4163-a208-de52a41f7301/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/1929186d-8b67-4163-a208-de52a41f7301\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "80",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/1929186d-8b67-4163-a208-de52a41f7301/8633724355705063228",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/1929186d-8b67-4163-a208-de52a41f7301\/8633724355705063228",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "23",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/1929186d-8b67-4163-a208-de52a41f7301/location",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/1929186d-8b67-4163-a208-de52a41f7301\/location",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8572",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/1929186d-8b67-4163-a208-de52a41f7301/location/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/1929186d-8b67-4163-a208-de52a41f7301\/location\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "79",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/6939115775678203498",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/6939115775678203498",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "19",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/vehicles",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/vehicles",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8571",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/vehicles/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/vehicles\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "6355",
+							"uri": "https://127.0.0.1:8443/latest/meta-data/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/latest\/meta-data\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6386",
+							"uri": "https://127.0.0.1:8443/metadata/instance",
+							"nodeName": "https:\/\/127.0.0.1:8443\/metadata\/instance",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6388",
+							"uri": "https://127.0.0.1:8443/metadata/v1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/metadata\/v1",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6370",
+							"uri": "https://127.0.0.1:8443/opc/v1/instance/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/opc\/v1\/instance\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6377",
+							"uri": "https://127.0.0.1:8443/opc/v2/instance/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/opc\/v2\/instance\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "6390",
+							"uri": "https://127.0.0.1:8443/openstack/latest/meta_data.json",
+							"nodeName": "https:\/\/127.0.0.1:8443\/openstack\/latest\/meta_data.json",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8573",
+							"uri": "https://127.0.0.1:8443/workshop/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "81",
+							"uri": "https://127.0.0.1:8443/workshop/8713083092385969827",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/8713083092385969827",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "775",
+							"uri": "https://127.0.0.1:8443/workshop/api",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8577",
+							"uri": "https://127.0.0.1:8443/workshop/api/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "83",
+							"uri": "https://127.0.0.1:8443/workshop/api/6970677282674973463",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/6970677282674973463",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "777",
+							"uri": "https://127.0.0.1:8443/workshop/api/management",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8583",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "85",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/4583047565287865602",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/4583047565287865602",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "779",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8586",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "87",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/619893817133161490",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/619893817133161490",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "46",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/all?limit=30&offset=0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/all (limit,offset)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8588",
+							"uri": "https://127.0.0.1:8443/workshop/api/management/users/all/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/management\/users\/all\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "47",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "89",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/8588597280929925829",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/8588597280929925829",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "9650",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/actuator/health",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/actuator\/health",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "51",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/mechanic_report?report_id=2",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/mechanic_report (report_id)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8593",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/mechanic_report/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/mechanic_report\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8590",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/receive_report/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/receive_report\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "52",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/service_requests?limit=30&offset=0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/service_requests (limit,offset)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8597",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/service_requests/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/service_requests\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "788",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8601",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "91",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/8695401622539409054",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/8695401622539409054",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "798",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8603",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "93",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/4513105924751312987",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/4513105924751312987",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8613",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8609",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/1\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "42",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/all?limit=30&offset=0",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/all (limit,offset)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8607",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/all/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/all\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "38",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/products",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/products",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8615",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/products/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/products\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8611",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/return_qr_code/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/return_qr_code\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "33",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts ()({content,title})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8484",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/ ()({content,title})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "34",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9/comment",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9\/comment ()({content})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8485",
+							"uri": "https://127.0.0.1:8443/community/api/v2/community/posts/tiSTSUzh4BwtvYSLWPsqu9/comment/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/community\/posts\/tiSTSUzh4BwtvYSLWPsqu9\/comment\/ ()({content})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "36",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/new-coupon",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/new-coupon ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8483",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/new-coupon/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/new-coupon\/ ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "37",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/validate-coupon",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/validate-coupon ()({coupon_code})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8487",
+							"uri": "https://127.0.0.1:8443/community/api/v2/coupon/validate-coupon/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/community\/api\/v2\/coupon\/validate-coupon\/ ()({coupon_code})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "101",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/forget-password",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/forget-password ()({email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "2",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/forget-password",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/forget-password ()({email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8488",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/forget-password/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/forget-password\/ ()({email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/login",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/login ()({email,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "242",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/login",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/login ()({email,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8489",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/login/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/login\/ ()({email,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "0",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/signup",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/signup ()({email,name,number,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "306",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/signup",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/signup ()({email,name,number,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "8490",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/signup/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/signup\/ ()({email,name,number,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "2190",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user/login-with-token",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user\/login-with-token ()({email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "8494",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2.7/user/login-with-token/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2.7\/user\/login-with-token\/ ()({email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8491",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/check-otp/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/check-otp\/ ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8496",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/check-otp/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/check-otp\/ ()({otp,password,email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "5",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/user/login-with-token",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/user\/login-with-token ()({email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "403",
+							"otherinfo": ""
+						},
+						{
+							"id": "8497",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v4.0/user/login-with-token/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v4.0\/user\/login-with-token\/ ()({email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "8",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/change-email",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/change-email ()({new_email,old_email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8495",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/change-email/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/change-email\/ ()({new_email,old_email})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "11",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/pictures",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/pictures ()(multipart:file)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "9837",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/pictures",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/pictures ()(multipart:rtobject)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8493",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/pictures/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/pictures\/ ()(multipart:file)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "7",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/reset-password",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/reset-password ()({email,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8492",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/reset-password/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/reset-password\/ ()({email,password})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "9",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/verify-email-token",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/verify-email-token ()({old_email,new_email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8499",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/verify-email-token/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/verify-email-token\/ ()({old_email,new_email,token})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "12",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos ()(multipart:file)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "9878",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos ()(multipart:rtobject)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8501",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/ ()(multipart:file)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "22",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/add_vehicle",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/add_vehicle ()({pincode,vin})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8508",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/add_vehicle/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/add_vehicle\/ ()({pincode,vin})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "28",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/resend_email",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/resend_email",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8504",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/vehicle/resend_email/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/vehicle\/resend_email\/",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "455",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/signup",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/signup ()({name,email,number,password,mechanic_code})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "400",
+							"otherinfo": ""
+						},
+						{
+							"id": "8506",
+							"uri": "https://127.0.0.1:8443/workshop/api/mechanic/signup/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/mechanic\/signup\/ ()({name,email,number,password,mechanic_code})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "48",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/contact_mechanic",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/contact_mechanic ()({mechanic_api,mechanic_code,number_of_repeats,repeat_request_if_failed,problem_details,vin})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8503",
+							"uri": "https://127.0.0.1:8443/workshop/api/merchant/contact_mechanic/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/merchant\/contact_mechanic\/ ()({mechanic_api,mechanic_code,number_of_repeats,repeat_request_if_failed,problem_details,vin})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "44",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/apply_coupon",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/apply_coupon ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8513",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/apply_coupon/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/apply_coupon\/ ()({coupon_code,amount})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "40",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders ()({product_id,quantity})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8519",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/ ()({product_id,quantity})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "43",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/return_order?order_id=33",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/return_order (order_id)",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8526",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/return_order/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/return_order\/",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "39",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/products",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/products ()({name,image_url,price})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8522",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/products/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/products\/ ()({name,image_url,price})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						},
+						{
+							"id": "14",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/10",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/10 ()({id,videoName,video_url,conversion_params})",
+							"method": "PUT",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8500",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/videos/10/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/videos\/10\/ ()({id,videoName,video_url,conversion_params})",
+							"method": "PUT",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "41",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/1 ()({product_id,quantity})",
+							"method": "PUT",
+							"param": "",
+							"attack": "",
+							"evidence": "401",
+							"otherinfo": ""
+						},
+						{
+							"id": "8515",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/1/",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/1\/ ()({product_id,quantity})",
+							"method": "PUT",
+							"param": "",
+							"attack": "",
+							"evidence": "404",
+							"otherinfo": ""
+						}
+					],
+					"count": "180",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "388",
+					"wascid": "20",
+					"sourceid": "31"
+				},
+				{
+					"pluginid": "10111",
+					"alertRef": "10111",
+					"alert": "Authentication Request Identified",
+					"name": "Authentication Request Identified",
+					"riskcode": "0",
+					"confidence": "1",
+					"riskdesc": "Informational (Low)",
+					"desc": "<p>The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to \"Auto-Detect\" then this rule will change the authentication to match the request identified.</p>",
+					"instances":[ 
+						{
+							"id": "29",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v2/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v2\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "email",
+							"attack": "",
+							"evidence": "password",
+							"otherinfo": "userParam=email\nuserValue=zaproxy@example.com\npasswordParam=password"
+						},
+						{
+							"id": "20",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/v3/check-otp",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/v3\/check-otp ()({otp,password,email})",
+							"method": "POST",
+							"param": "email",
+							"attack": "",
+							"evidence": "password",
+							"otherinfo": "userParam=email\nuserValue=zaproxy@example.com\npasswordParam=password"
+						},
+						{
+							"id": "132",
+							"uri": "https://127.0.0.1:8443/identity/api/v2/user/reset-password",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/v2\/user\/reset-password ()({email,password})",
+							"method": "POST",
+							"param": "email",
+							"attack": "",
+							"evidence": "password",
+							"otherinfo": "userParam=email\nuserValue=zaproxy@example.com\npasswordParam=password"
+						},
+						{
+							"id": "18",
+							"uri": "https://127.0.0.1:8443/identity/api/auth/login",
+							"nodeName": "https:\/\/127.0.0.1:8443\/identity\/api\/auth\/login ()({email,password})",
+							"method": "POST",
+							"param": "email",
+							"attack": "",
+							"evidence": "password",
+							"otherinfo": "userParam=email\nuserValue=zaproxy@example.com\npasswordParam=password"
+						}
+					],
+					"count": "4",
+					"systemic": false,
+					"solution": "<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>",
+					"otherinfo": "<p>userParam=email</p><p>userValue=zaproxy@example.com</p><p>passwordParam=password</p>",
+					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</p>",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "10"
+				},
+				{
+					"pluginid": "10015",
+					"alertRef": "10015",
+					"alert": "Re-examine Cache-control Directives",
+					"name": "Re-examine Cache-control Directives",
+					"riskcode": "0",
+					"confidence": "1",
+					"riskdesc": "Informational (Low)",
+					"desc": "<p>The cache-control header has not been set properly or is missing, allowing the browser and proxies to cache content. For static assets like css, js, or image files this might be intended, however, the resources should be reviewed to ensure that no sensitive content will be cached.</p>",
+					"instances":[ 
+						{
+							"id": "543",
+							"uri": "https://127.0.0.1:8443/workshop/api/shop/orders/1",
+							"nodeName": "https:\/\/127.0.0.1:8443\/workshop\/api\/shop\/orders\/1",
+							"method": "GET",
+							"param": "cache-control",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>For secure content, ensure the cache-control HTTP header is set with \"no-cache, no-store, must-revalidate\". If an asset should be cached consider setting the directives \"public, max-age, immutable\".</p>",
+					"otherinfo": "",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#web-content-caching</p><p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control</p><p>https://grayduck.mn/2021/09/13/cache-control-recommendations/</p>",
+					"cweid": "525",
+					"wascid": "13",
+					"sourceid": "59"
+				}
+			]
+		}
+	],
+	"sequences":[
+	]
+
+}

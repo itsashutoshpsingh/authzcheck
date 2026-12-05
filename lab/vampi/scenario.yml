@@ -1,0 +1,22 @@
+name: vampi
+base_url: http://127.0.0.1:5001
+spec: openapi3.yml
+actors:
+  A:
+    login: {method: POST, path: /users/v1/login, json: {username: name1, password: pass1}, token_path: auth_token, header: "Authorization: Bearer {token}"}
+  B:
+    login: {method: POST, path: /users/v1/login, json: {username: name2, password: pass2}, token_path: auth_token, header: "Authorization: Bearer {token}"}
+setup:
+  - {actor: anon, method: GET, path: /createdb}
+  - {actor: A, method: POST, path: /books/v1, json: {book_title: AsecretBook, secret: "A-PRIVATE-7781"}}
+  - {actor: B, method: POST, path: /books/v1, json: {book_title: BsecretBook, secret: "B-PRIVATE-2240"}}
+markers:
+  A: ["A-PRIVATE-7781"]
+  B: ["B-PRIVATE-2240"]
+param_sources:
+  book_title: {value: AsecretBook}
+  username: {value: name1}
+include:
+  - "GET /books/v1/{book_title}"
+  - "GET /users/v1/{username}"
+  - "GET /me"

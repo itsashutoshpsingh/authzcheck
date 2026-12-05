@@ -1,0 +1,17 @@
+openapi: 3.0.1
+info: {title: OWASP Juice Shop (access-control subset), version: "1.0"}
+servers: [{url: http://127.0.0.1:3000}]
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer}
+security: [{bearerAuth: []}]
+paths:
+  /rest/user/login:
+    post: {operationId: login, security: [], summary: Log in}
+  /rest/basket/{id}:
+    get:
+      operationId: getBasket
+      summary: View a basket by id
+      parameters: [{name: id, in: path, required: true, schema: {type: integer}}]
+  /rest/products/search:
+    get: {operationId: searchProducts, security: [], summary: Public product search}

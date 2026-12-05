@@ -1,0 +1,77 @@
+{
+  "ground_truth_file": "data/ground_truth.yml",
+  "apps": {
+    "vampi": {
+      "authzcheck": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 1
+      },
+      "n_vuln": 2,
+      "n_safe": 1
+    },
+    "juiceshop": {
+      "authzcheck": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 0
+      },
+      "n_vuln": 1,
+      "n_safe": 0
+    },
+    "crapi": {
+      "authzcheck": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2
+      },
+      "zap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "tn": 2
+      },
+      "n_vuln": 2,
+      "n_safe": 2
+    }
+  },
+  "totals": {
+    "authzcheck": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 3
+    },
+    "zap": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "tn": 3
+    }
+  },
+  "recall_precision": {
+    "authzcheck": {
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "zap": {
+      "recall": 0.0,
+      "precision": null
+    }
+  }
+}

@@ -1,0 +1,43 @@
+[
+  {
+    "endpoint": "GET /users/v1/{username}",
+    "method": "GET",
+    "cls": "object-read-crossuser",
+    "attacker": "B",
+    "concrete_path": "/users/v1/name1",
+    "similarity": 1.0,
+    "markers_found": [],
+    "owner_status": 200,
+    "attacker_status": 200,
+    "control_status": 404,
+    "reason": "body 100% identical to A's own response"
+  },
+  {
+    "endpoint": "GET /users/v1/{username}",
+    "method": "GET",
+    "cls": "unauth-access",
+    "attacker": "anon",
+    "concrete_path": "/users/v1/name1",
+    "similarity": 1.0,
+    "markers_found": [],
+    "owner_status": 200,
+    "attacker_status": 200,
+    "control_status": 404,
+    "reason": "body 100% identical to A's own response"
+  },
+  {
+    "endpoint": "GET /books/v1/{book_title}",
+    "method": "GET",
+    "cls": "object-read-crossuser",
+    "attacker": "B",
+    "concrete_path": "/books/v1/AsecretBook",
+    "similarity": 1.0,
+    "markers_found": [
+      "A-PRIVATE-7781"
+    ],
+    "owner_status": 200,
+    "attacker_status": 200,
+    "control_status": 404,
+    "reason": "A's private value(s) ['A-PRIVATE-7781'] returned to B; body 100% identical to A's own response"
+  }
+]

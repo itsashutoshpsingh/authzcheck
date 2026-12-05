@@ -1,0 +1,9 @@
+app,endpoint,label,class,authzcheck,zap
+vampi,GET /books/v1/{book_title},vulnerable,BOLA,detected,missed
+vampi,GET /users/v1/{username},vulnerable,BOLA,detected,missed
+vampi,GET /me,safe,none,missed,missed
+juiceshop,GET /rest/basket/{id},vulnerable,BOLA,detected,missed
+crapi,GET /identity/api/v2/vehicle/{vehicleId}/location,vulnerable,BOLA,detected,missed
+crapi,GET /workshop/api/shop/orders/{order_id},vulnerable,BOLA,detected,missed
+crapi,GET /identity/api/v2/user/dashboard,safe,none,missed,missed
+crapi,GET /community/api/v2/community/posts/recent,safe,none,missed,missed

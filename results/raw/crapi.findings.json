@@ -1,0 +1,47 @@
+[
+  {
+    "endpoint": "GET /identity/api/v2/vehicle/{vehicleId}/location",
+    "method": "GET",
+    "cls": "object-read-crossuser",
+    "attacker": "B",
+    "concrete_path": "/identity/api/v2/vehicle/c822da91-dc53-40b3-a843-5df1cbb9667c/location",
+    "similarity": 1.0,
+    "markers_found": [
+      "alice-ac@example.com"
+    ],
+    "owner_status": 200,
+    "attacker_status": 200,
+    "control_status": 400,
+    "reason": "A's private value(s) ['alice-ac@example.com'] returned to B; body 100% identical to A's own response"
+  },
+  {
+    "endpoint": "GET /workshop/api/shop/orders/{order_id}",
+    "method": "GET",
+    "cls": "object-read-crossuser",
+    "attacker": "B",
+    "concrete_path": "/workshop/api/shop/orders/8",
+    "similarity": 1.0,
+    "markers_found": [
+      "alice-ac@example.com"
+    ],
+    "owner_status": 200,
+    "attacker_status": 200,
+    "control_status": 404,
+    "reason": "A's private value(s) ['alice-ac@example.com'] returned to B; body 100% identical to A's own response"
+  },
+  {
+    "endpoint": "GET /workshop/api/shop/orders/{order_id}",
+    "method": "GET",
+    "cls": "unauth-access",
+    "attacker": "anon",
+    "concrete_path": "/workshop/api/shop/orders/8",
+    "similarity": 1.0,
+    "markers_found": [
+      "alice-ac@example.com"
+    ],
+    "owner_status": 200,
+    "attacker_status": 200,
+    "control_status": 404,
+    "reason": "A's private value(s) ['alice-ac@example.com'] returned to anon; body 100% identical to A's own response"
+  }
+]

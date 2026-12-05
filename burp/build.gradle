@@ -1,0 +1,10 @@
+plugins { id 'java' }
+group = 'com.github.itsashutoshpsingh'
+version = '0.1.0'
+repositories { mavenCentral() }
+dependencies {
+    // Burp Suite Montoya API (compile-only; provided by Burp at runtime)
+    compileOnly 'net.portswigger.burp.extensions:montoya-api:2025.8'
+}
+java { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
+jar { archiveBaseName = 'authzcheck-burp' }

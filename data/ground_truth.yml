@@ -1,0 +1,30 @@
+# Access-control ground truth for the benchmark targets.
+# Each endpoint is labelled vulnerable/safe by MANUAL verification (curl as two
+# real users + anonymous), independent of authzcheck. "evidence" records what was
+# observed. Scope = the object/authenticated endpoints each scenario probes.
+vampi:
+  version: "git f16052d (2026-04-07)"
+  mode: "vulnerable=1 (VAmPI's own switch)"
+  endpoints:
+    - {endpoint: "GET /books/v1/{book_title}", label: vulnerable, cls: BOLA,
+       evidence: "user B reads user A's book and its secret field (A-PRIVATE-7781); docs: Broken Object Level Authorization"}
+    - {endpoint: "GET /users/v1/{username}", label: vulnerable, cls: BOLA,
+       evidence: "any user and anonymous read any account's email by username; docs: Excessive Data Exposure / enumeration"}
+    - {endpoint: "GET /me", label: safe, cls: none,
+       evidence: "returns only the caller's own account; anonymous gets 401"}
+juiceshop:
+  version: "image bkimminich/juice-shop:latest (pulled 2026-12-05)"
+  endpoints:
+    - {endpoint: "GET /rest/basket/{id}", label: vulnerable, cls: BOLA,
+       evidence: "user B reads user A's basket (UserId 26) by id; a non-existent id returns data:null; known Juice Shop 'View Basket' BOLA"}
+crapi:
+  version: "crapi/* :latest (pulled 2026-12-05)"
+  endpoints:
+    - {endpoint: "GET /identity/api/v2/vehicle/{vehicleId}/location", label: vulnerable, cls: BOLA,
+       evidence: "user B reads user A's vehicle GPS location and email; anonymous gets 401; docs: crAPI Challenge 1 (vehicle location BOLA)"}
+    - {endpoint: "GET /workshop/api/shop/orders/{order_id}", label: vulnerable, cls: BOLA,
+       evidence: "user B and anonymous read user A's order with A's email and phone number by sequential order id"}
+    - {endpoint: "GET /identity/api/v2/user/dashboard", label: safe, cls: none,
+       evidence: "each user sees only their own dashboard; anonymous gets 404"}
+    - {endpoint: "GET /community/api/v2/community/posts/recent", label: safe, cls: none,
+       evidence: "shared community feed, the same for every authenticated user by design; anonymous gets 401"}

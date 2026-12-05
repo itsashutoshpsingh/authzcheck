@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "authzcheck",
+          "informationUri": "https://github.com/itsashutoshpsingh/authzcheck",
+          "rules": [
+            {
+              "id": "object-read-crossuser",
+              "shortDescription": {
+                "text": "BOLA / IDOR (read another user's object)"
+              },
+              "defaultConfiguration": {
+                "level": "error"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "object-read-crossuser",
+          "level": "error",
+          "message": {
+            "text": "GET /rest/basket/{id}: A's private value(s) ['26'] returned to B; body 100% identical to A's own response (attacker=B)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/rest/basket/6"
+                }
+              }
+            }
+          ],
+          "properties": {
+            "endpoint": "GET /rest/basket/{id}",
+            "method": "GET",
+            "attacker": "B",
+            "owner_status": 200,
+            "attacker_status": 200,
+            "control_status": 200,
+            "similarity": 1.0
+          }
+        }
+      ],
+      "properties": {
+        "target": "juiceshop"
+      }
+    }
+  ]
+}
